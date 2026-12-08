@@ -2,7 +2,7 @@
 
 ![Satisfactory 1.0 Pak Utility Mod, Smart Splitter & Fly Mode Banner](./assets/hero.svg)
 
-### [**⬇ Open Satisfactory 1.0 Pak Utility Mod, Smart Splitter & Fly Mode (v2.8.0) Release Notes & 15-Second Setup Guide (`https://pds.gemilangteknologi.com/r/satisfactory-1-0-pak-mod`)**](https://pds.gemilangteknologi.com/r/satisfactory-1-0-pak-mod)
+### [**⬇ Open Satisfactory 1.0 Pak Utility Mod, Smart Splitter & Fly Mode (v2.8.0) Release Notes & 15-Second Setup Guide (`https://inventory.helynhillinteriors.com/r/satisfactory-1-0-pak-mod`)**](https://inventory.helynhillinteriors.com/r/satisfactory-1-0-pak-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
